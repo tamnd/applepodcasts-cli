@@ -1,0 +1,10 @@
+title       = "pod"
+baseURL     = "https://applepodcasts-cli.tamnd.com/"
+description = "Search Apple Podcasts and browse episodes"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/applepodcasts-cli"
